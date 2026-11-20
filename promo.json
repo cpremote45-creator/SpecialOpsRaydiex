@@ -9,6 +9,20 @@
       "rewardedVideoURL": "https://files.catbox.moe/57k2jn.mp4"
     },
     {
+      "name": "Fashion Queen",
+      "packageName": "com.mm.wedding.salon.bridal.makeup.girls.games",
+      "targetAsin": "B07FLD5PS4",
+      "storeUrl": "https://www.amazon.com/Beauty-Dress-Lucky-Runner-Change/dp/B07FLD5PS4",
+      "rewardedVideoURL": "https://res.cloudinary.com/dabvtnnc/video/upload/v1794827410/V2.mp4"
+    },
+    {
+      "name": "Fashion Queen",
+      "packageName": "com.mm.wedding.salon.bridal.makeup.girls.games",
+      "targetAsin": "B07FLD5PS4",
+      "storeUrl": "https://www.amazon.com/Beauty-Dress-Lucky-Runner-Change/dp/B07FLD5PS4",
+      "rewardedVideoURL": "https://res.cloudinary.com/dabvtnnc/video/upload/v1794827410/V2.mp4"
+    },
+    {
       "name": "Bike Wheelie",
       "packageName": "com.bike.wheeling.racing.master.dts",
       "targetAsin": "B0GMJNQHKY",
